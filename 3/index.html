@@ -1,0 +1,932 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="verden">
+      
+      
+        <link rel="canonical" href="https://verdenmax.github.io/paper-note/3/">
+      
+      
+        <link rel="prev" href="../2/">
+      
+      
+        <link rel="next" href="../4/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.22">
+    
+    
+      
+        <title>Acquisition and Analysis of DIA-Based Proteomic Data: A Comprehensive Survey in 2023 - verden note</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.84d31ad4.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#acquisition-and-analysis-of-dia-based-proteomic-data-a-comprehensive-survey-in-2023" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="verden note" class="md-header__button md-logo" aria-label="verden note" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            verden note
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Acquisition and Analysis of DIA-Based Proteomic Data: A Comprehensive Survey in 2023
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="verden note" class="md-nav__button md-logo" aria-label="verden note" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    verden note
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    本网站记录研究生期间阅读的论文笔记
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Quantitative Proteomics by Metabolic Labeling of Model Organisms
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    数据非依赖采集DIA 解决方案
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Acquisition and Analysis of DIA-Based Proteomic Data: A Comprehensive Survey in 2023
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Acquisition and Analysis of DIA-Based Proteomic Data: A Comprehensive Survey in 2023
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#dia-data-acquisition-schemes" class="md-nav__link">
+    <span class="md-ellipsis">
+      DIA DATA ACQUISITION SCHEMES
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#spectrum-first-versus-chromatogram-first-in-library-based-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spectrum-First Versus Chromatogram-First in Library-Based Search
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#software-tools-for-dia-data-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      SOFTWARE TOOLS FOR DIA DATA ANALYSIS
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SOFTWARE TOOLS FOR DIA DATA ANALYSIS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#spectra-reconstruction" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spectra Reconstruction
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#library-based-spectrum-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      Library-Based &amp; Spectrum-First
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#library-based-chromatogram-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      Library-Based &amp; Chromatogram-First
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sequence-based-spectrum-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sequence-Based &amp; Spectrum-First
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#working-with-libraries-in-dia-data-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      WORKING WITH LIBRARIES IN DIA DATA ANALYSIS
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dia-benchmark-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      DIA BENCHMARK DATASETS
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    DIA-NN
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    DIA-NN 说明文档
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    6
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#dia-data-acquisition-schemes" class="md-nav__link">
+    <span class="md-ellipsis">
+      DIA DATA ACQUISITION SCHEMES
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#spectrum-first-versus-chromatogram-first-in-library-based-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spectrum-First Versus Chromatogram-First in Library-Based Search
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#software-tools-for-dia-data-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      SOFTWARE TOOLS FOR DIA DATA ANALYSIS
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SOFTWARE TOOLS FOR DIA DATA ANALYSIS">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#spectra-reconstruction" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spectra Reconstruction
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#library-based-spectrum-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      Library-Based &amp; Spectrum-First
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#library-based-chromatogram-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      Library-Based &amp; Chromatogram-First
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sequence-based-spectrum-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sequence-Based &amp; Spectrum-First
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#working-with-libraries-in-dia-data-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      WORKING WITH LIBRARIES IN DIA DATA ANALYSIS
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dia-benchmark-datasets" class="md-nav__link">
+    <span class="md-ellipsis">
+      DIA BENCHMARK DATASETS
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="acquisition-and-analysis-of-dia-based-proteomic-data-a-comprehensive-survey-in-2023">Acquisition and Analysis of DIA-Based Proteomic Data: A Comprehensive Survey in 2023</h1>
+<p><a href="../PIIS1535947624000021.pdf">pdf</a></p>
+<p>首先，也是同样介绍了DIA的高通量、精准且可重复的定量。</p>
+<p>DIA acquisition schemes are categorized based on the design of precursor isolation windows, highlighting wide-window, overlapping-window,narrow-window, scanning quadrupole-based, and parallel accumulation-serial fragmentation–enhanced DIA methods.</p>
+<p>DIA data analysis, major strategies are classified into spectrum reconstruction, sequence-based search, library-based search, de novo sequencing, and sequencing-independent approache.</p>
+<h2 id="dia-data-acquisition-schemes">DIA DATA ACQUISITION SCHEMES</h2>
+<p>three methods：full-scan DIA, windowed DIA, and unconventional method</p>
+<p>The category of unconventional methods includes mixed-mode DIA and direct-infusion DIA.</p>
+<p><img alt="" src="../3-1.png" /></p>
+<div class="admonition note">
+<p class="admonition-title">Full-Scan DIA</p>
+<p>CID</p>
+<p>之前需要两次进样，Two runs for each samples</p>
+<ul>
+<li>one using a fixed low voltage to sample unfragmented precursor ions </li>
+<li>another using a fixed high voltage to sample fragmented ions.</li>
+</ul>
+<p>After</p>
+<p>in-cell fragmentation with switchable collision energies 交替采集MS1，MS2.</p>
+<p>add wave ions mobility</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Wide-Window DIA</p>
+<p>windowed DIA methods are proposed to partition the full m/z range into segments allocated to multiple MS2 scans per cycle </p>
+<p>只是单纯均匀的分割，没有解决 precursor 的分布不均匀的问题。所以就引出了可变分割，不同的范围窗口大小不一样。</p>
+<p>不同仪器推出不同的窗口大小，并且结合各自技术进行更加精确的鉴定。</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">MS1-Enhanced Wide-Window DIA</p>
+<p>enhance MS1 scans for overall data quality improvement, either by m/z range segmentation or inserting MS1 scans per cycle .</p>
+<p>不只是调整ms2的窗口，通过调整ms1的窗口或者扫描频次来优化最后的结果。</p>
+<p>Three MS1 scans each spanning 200 m/z range were inserted before the first, 18<sup>th</sup>, and 35<sup>th</sup> of 51 MS2 scans per cycle </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Narrow-Window DIA</p>
+<p>宽窗口DIA面临 precursor 选择性不足，并且较宽的窗口内同时碎裂多个前体离子，导致 precursor 与 碎片离子无一一对应关系。</p>
+<p>所以现在一系列DIA方法在缩减窗口宽度。</p>
+<p>narrow isolation windows 分为 multi-injection and single-injection</p>
+<p>PulseDIA 就是 multi-injection ，通过将可变划分的区段按照进样次数均分子区间。</p>
+<p>对于 signle-injection ，那么就要设计好窗口了，会采用可变窗口设计。</p>
+<p>Orbitrap Astral 运行平行采样 ms1，ms2</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Overlapping-Window DIA</p>
+<p>如果只是单纯使用 narrow-Window 那么会导致 long cycle.</p>
+<p>于是就有了 incorporates overlapping window arrangements and relies on computational demultiplexing regions for data interpretation. MSX 方案。</p>
+<p>MSX:  using 20 MS2 scans per cycle. By evenly slicing the whole m/z range into 100 segments, each scan randomly contains five discrete 4 m/z subwindows.</p>
+<p>每个周期采用独立的子窗口排列组合，确保每个区段在不同扫描索引中出现一次，且相邻周期的两次扫描最多共享一个相同子窗口。</p>
+<p>通过解卷积，就可以提升5倍的选择性。</p>
+<p>该算法的基本原理是通过求解非负最小二乘问题，将实际谱图中特定m/z区间的信号强度表示为相关解卷积区间内该m/z区间信号强度的线性组合</p>
+<p>前面的 multi-injection 是 "时间换质量"。而现在这个 MSX 是 “计算换通量”。</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Scanning Quadrupole-Based DIA</p>
+<p>没看懂</p>
+<p>通过线性扫描四极杆射频电压与直流电压，实现传输窗口的连续移动，使得四极杆1（Q1）能够在遍历目标质量范围的同时，持续传输隔离窗口内的前体离子。由此产生的扫描四极杆技术新增了一个Q1维度。</p>
+<p>扫描四极杆技术也可视为一种独特的周期内重叠窗口配置，能显著提升前体离子选择性。</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">diaPASEF</p>
+<p>ions with higher m/z values generally exhibit lower mobility (higher 1/K0), leading to their earlier release from the TIMS analyzer compared to ions with lower m/z values.</p>
+<p>高电荷的离子往往淌度比较低。</p>
+<p>PASEF 方法 an instrument control strategy to step the quadrupole as a function of the TIMS ramp time.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Unconventional Methods</p>
+<p>mixed-mode DIA methods incorporate additional schemes like DDA and targeted acquisition alongside DIA</p>
+<p>MMA 方案，结合宽窄窗口，DDA与靶向，限制precursor ion 共碎裂前提下最大化采样复杂度。</p>
+<p>DDIA, which inserts DDA MS2 scans between MS1 and DIA MS2 scans per cycle. Splitting spectra enables construction of a small run-specific library with accurate RTs from DDA data. This library can refine fragmentation and RT prediction to assist in proteome profiling based on DIA data</p>
+<p>DDIA 通过插入DDA 扫描，可以得到DDA数据。通过DDA数据来实现预测RT等等。</p>
+<p>Hybrid-DIA 方案，在宽窗口扫描前增加了两步（两步式触发增加碎片离子信噪比，其实这里就是靶向采集）：</p>
+<ul>
+<li>
+<p>每个周期先 <strong>获取ms1用于检测重标肽段。</strong> (依赖于预先建立的、包含目标肽段精确信息的谱图库或列表：已经预先通过先前的实验，明确知道想要定量的特定肽段称为 <strong>目标肽段</strong>，已经预先有了轻重m/z,大概保留时间)</p>
+</li>
+<li>
+<p>若识别到预期信号，则触发平行反应检测（PRM）扫描，随后对预定义的轻标执行MSX扫描。</p>
+</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">STRATEGIES FOR DIA DATA ANALYSIS</p>
+<p>spectrum reconstruction, sequence-based search, library-based search, de novo sequencing, and sequencing-independent </p>
+</div>
+<p><img alt="" src="../3-2.png" /></p>
+<div class="admonition tip">
+<p class="admonition-title">Spectra Reconstruction</p>
+<p>贺老师之前组会向冉飞师兄提问的，将一个DIA谱图转化为DDA谱图的问题。</p>
+<p>deconvolute raw DIA MS data through clustering potentially related fragment ion signals or pairing precursor-fragment ion signals</p>
+<p>DeMux and DIA-Umpire 这两个软件使用了这个方法，重点是如何进行 deconvolute 将不同的从中分离出来。</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Sequence-Based Search</p>
+<p>就是经典DDA 方法，SEQUEST、pFind and MSFragger 。</p>
+<p>该方法不需要 deconvolute DIA spectra ，直接对DIA spectra 进行处理。并且 without heavily relying on prior information or MS2 spectra pre-processing.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Library-Based Search</p>
+<p>谱库搜索是最常见，也是最简单的方法，该方法需要引入 prior information。</p>
+<p>主要包含信息：peptide fragmentation patterns, peptide RT values, precursor ion mobility values, and peptide MS detectability (e.g., ioni-zation efficiency and ion transmission efficiency)</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">De Novo Sequencing</p>
+<p>de novo sequencing can be implemented on DIA data processing when the spectra have been deconvoluted using a spectra reconstruction approach, or when the DIA data is acquired using a DDA-like narrow window。</p>
+<p>但是DeepNovo-DIA 直接依赖于 featrue detection and determination of potential precursor-fragment ion pairs，不需要进行 deconvolute。</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Sequencing-Independent</p>
+<p>approach to utilize raw MS data to extract useful knowledge while skipping the sequencing step</p>
+<p>compareMS :builds a phylogenetic tree by calculating spectral similarity as a distance matrix from DDA raw data acquired from samples of various species</p>
+<p>MS raw data as input and to predict sample phenotypes such as the disease state as output。</p>
+<p>总的来说就是跳过了鉴定，不管中间序列是什么，直接得到结果。</p>
+</div>
+<p><img alt="" src="../3-3.png" /></p>
+<h2 id="spectrum-first-versus-chromatogram-first-in-library-based-search">Spectrum-First Versus Chromatogram-First in Library-Based Search</h2>
+<p>根据数据分析流程中的应用阶段，基于谱库的DIA数据搜索分为谱图优先与色谱优先。</p>
+<ul>
+<li>
+<p>谱图优先中先进行谱图谱图匹配，将某个单肽的碎片离子视为一个整体进行处理。</p>
+</li>
+<li>
+<p>色谱图优先将碎片离子视为独立单元，先提取离子流色谱图，重建碎片离子XIC。</p>
+</li>
+</ul>
+<h2 id="software-tools-for-dia-data-analysis">SOFTWARE TOOLS FOR DIA DATA ANALYSIS</h2>
+<h3 id="spectra-reconstruction">Spectra Reconstruction</h3>
+<p>three step: pre-processing and feature detection, ion peak grouping, and spectra generation</p>
+<p>Ion peak grouping is then implemented to relate precursor and fragment ion signals or correlate two fragment ion signals <strong>based on their ion trace similarities</strong>. （基于相似性对谱峰进行分组,关联 precursor，或者互相关联。这样之后就可以 deconvolute）</p>
+<div class="admonition note">
+<p class="admonition-title">The Ion Accounting algorithm</p>
+<ol>
+<li>applying a 2D convolutional filter on a mass spectral map （检测潜在离子，过滤干扰）</li>
+<li>with apex retention time (RT) deviations below a threshold for each precursor ion group .（根据预测RT来分组）</li>
+<li>generates a table of associated precursor-fragment ions, annotated by properties like monoisotopic mass, aggregated peak area, and apex RT</li>
+<li>Fragment signals correlated to multiple precursors are initially assigned to all, then reassigned according to the match quality（最后分配，对于多个precursor 相关的优先分配给所有候选 precursor）</li>
+</ol>
+</div>
+<div class="admonition note">
+<p class="admonition-title">ETISEQ:</p>
+<p>ETISEQ: 在过滤污染信号后，constructing XICs,associates fragments with precursors based on their correlation in the chromatogram axis
+谱图生成时，匹配多个precursor的信号将会分配到多个谱图，未匹配则分配给该保留时间所有谱图</p>
+</div>
+<blockquote>
+<p>DeMux:以强度最高的分箱作为种子点识别其他高相关性分箱，继而生成一维卷积滤波器以抑制噪声并惩罚共碎裂信号。</p>
+</blockquote>
+<div class="admonition note">
+<p class="admonition-title">DIA-Umpire</p>
+<p>DIA-Umpire ： <strong>可以生成适用与DDA的伪二级谱</strong>。</p>
+<ol>
+<li>traces are split into unimodal peak curves。将轨迹拆分成单峰曲线。</li>
+<li>precursor ions serve as seeds and are categorized into different quality tiers according to their isotopic signals in MS1 or MS2 spectra.以precursor 作为种子，根据同位素信号进行质量分级。<blockquote>
+<p>先找到可能的前体离子，再以它们为中心，去“招募”属于它们的碎片离子。</p>
+</blockquote>
+</li>
+<li>碎片离子归属主要依据碎片质量总和、色谱相似度排序及峰顶保留时间偏差。sum of fragment masses, or chromatogram similarity ranking and apex RT deviation</li>
+</ol>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Group-DIA</p>
+<ol>
+<li>dynamic programming, using spectral similarity as the metric 。首先用dp来以谱图相似性为指标对齐。</li>
+<li>ion peak correlations are performed experiment-wide by concatenating XICs for the same ions across runs.（通过不同实验的XIC分析，进行规模分析离子相关性</li>
+</ol>
+<p>为了解决 noise 和 XIC misalignment, 使用variational autoencoder model to extract latent representations of fragment XICs.
+然后 k-means clustered 。</p>
+<p>a precursor list with possible fragments generated from a protein sequence database are used to guide the pairing of fragment clusters with candidate precursors.（通过从数据库得到的可能precursor来进行 candidate pair.</p>
+<p>最后为了 deconvolute ，each selected fragment group 使用神经网络计算相似性。</p>
+</div>
+<h3 id="library-based-spectrum-first">Library-Based &amp; Spectrum-First</h3>
+<div class="highlight"><pre><span></span><code>spectrum-First 在 library-based 会优先进Spectrum-Spectrum match 。
+</code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">FT-ARM</p>
+<p>it dot products of compared spectra as SSM scores  （点积作为谱图得分</p>
+<p>to trace match quality along the chromatogram axis. (来追踪色谱上匹配质量</p>
+<p>highest SSM score serves as potential evidence for precursor ion detection. （最高分作为precursor 存在的证据</p>
+<p>当库碎片强度固定为1时，SSM轨迹可转化为定量指标，其曲线下面积反映聚合碎片强度。就是这个不同谱图上进行匹配，最后的一个曲线（类似于不同谱图匹配数目取消</p>
+<p>SSM得分还可用于基于靶向-诱饵策略的错误率估计。就是进行质量控制，可以把低于这个的过滤掉。</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">MSPLIT-DIA</p>
+<ol>
+<li>using cosine similarity 来对谱库打分。</li>
+<li>top cosine similarity is retained</li>
+<li>support XIC building for top fragments by extending adjacent spectra for each precursor （就是使用上一步打分最高的谱图，用其附近谱图进行构建XIC</li>
+<li>precursor score is the product of maximum SSM cosine similarity and mean fragment-fragment ion similarity（precursor 得分是最大 SSM 得分 与 fragent ion 之间相似度得分乘积。</li>
+</ol>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Encyclopedia</p>
+<ol>
+<li>SSM scores defined as the product of correlation-weighted dot products and the factorial of the number of matched ions（相关性加权点积和匹配离子数阶乘</li>
+<li>使用两轮搜索策略：首轮搜索仅利用谱图库的谱图信息；第二轮则加入保留时间</li>
+</ol>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Specter</p>
+<p>每个实验MS2谱图是库谱图的线性组合</p>
+<p>SSM scores are coefficients solved via non-negative least squares（打分使用最小二乘解系数</p>
+<p>所有前体离子的SSM轨迹均经过过滤，以筛选出至少包含五个连续SSM点且存在局部最大值的局部轨迹。保留得分最高的SSM用于计算子分数及判别分数，进而进行错误率估计。</p>
+<p>对于缺乏唯一性碎片的前体，则进行迭代搜索。</p>
+</div>
+<h3 id="library-based-chromatogram-first">Library-Based &amp; Chromatogram-First</h3>
+<p>首先输入谱图库与原始DIA数据（通常对库进行预处理以去除异常碎片并添加诱饵序列）；接着通过初步搜索将谱图库与实验DIA数据拟合，以校准质量误差并对齐保留时间；随后执行主搜索，为所有库前体离子及碎片离子构建XIC；最后将XIC拆分为候选离子峰，聚合成候选峰组进行评分、错误控制及定量（表4）</p>
+<div class="admonition tip">
+<p class="admonition-title">DIA-NN</p>
+<p>unique design: </p>
+<p>minimal scoring unit, the best peak, which is selected per peak group based on summed correlations with other peaks. Most scores are calculated based on this best peak to avoid introducing bias from low-quality peaks.
+使用最佳峰来计算得分，避免引入低质量峰的误差</p>
+<p>利用两步评分法：
+首先利用靶向-诱饵对计算子分数差异建立线性回归模型评估峰组质量；第二步将峰组子分数传递至前体，最终检测得分由采用交叉熵损失函数的全连接神经网络学习得出。</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">MaxDIA</p>
+<p>MaxDIA 与传统的不同之处detection and deisotoping for both MS1 and MS2 spectra from DIA data.</p>
+<p>eliminating potential signal reuse across peak groups （识别同位素峰簇，避免峰组间信号重复利用问题，适用与序列相似的分析</p>
+<p>使用 线性或者非线性 来校准 RT, IM, and raw data mass ，然后进行谱库评分，训练target-decoy discriminative model</p>
+</div>
+<h3 id="sequence-based-spectrum-first">Sequence-Based &amp; Spectrum-First</h3>
+<p>基于序列搜库中，由于缺少由于缺少碎片离子强度信息，更容易误匹配（DIA中碎片离子m/z相同</p>
+<div class="admonition note">
+<p class="admonition-title">PECAN</p>
+<p>PECAN通过结合目标肽段列表和背景肽段列表来评估碎片匹配的贡献度与随机性</p>
+<blockquote>
+<p>背景肽段列表：是为了评估随机匹配水平而构建的“干扰项”或“噪声”肽段集合。</p>
+</blockquote>
+<ol>
+<li>
+<p>将根据背景肽段列表和目标肽段列表生成的理论碎片离子强度，除以相似m/z离子的出现频次。</p>
+</li>
+<li>
+<p>从背景肽段列表生成诱饵肽段，通过评估随机匹配的质量来确定每个分离窗口的背景分数。</p>
+</li>
+</ol>
+<p>对于每个目标前体离子，在扣除SSM点积轨迹的窗口背景分数后，最终SSM分数通过局部轨迹校准后的分数均值计算。随后通过高质量匹配碎片离子的比例对鉴定肽段进行过滤</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">MSFragger</p>
+<ul>
+<li>
+<p>MSFragger-DIA first performs deisotoping and a preliminary search for mass calibration （先进行去同位素和初步搜索进行质量校准</p>
+</li>
+<li>
+<p>然后不依赖色谱进行full search </p>
+</li>
+<li>
+<p>XICs are subsequently constructed to filter out qualitatively invalid ions</p>
+</li>
+</ul>
+<p>算法采用 greedy strategy 将所有可能的碎片离子分给各个 precurosr，然后按照PSM得分匹配，然后将剩余的残余谱图进行接下来的匹配</p>
+<p>DIAmeter 也是限制每个谱图候选匹配最大数量，默认对电荷 1-5 每个状态保留 5 个前体离子候选。</p>
+</div>
+<h3 id="working-with-libraries-in-dia-data-analysis">WORKING WITH LIBRARIES IN DIA DATA ANALYSIS</h3>
+<p>一般来说，谱图包含两个核心信息：a precursor ion list and the associated precursor ion attributes 。</p>
+<p>a precursor ion list : 来限定最大搜索空间来约束特征检测与 peak group score</p>
+<p>the associated precursor ion attributes : 涵盖碎片模式、肽段保留时间及离子淌度</p>
+<div class="admonition note">
+<p class="admonition-title">Fragmentation patterns</p>
+<p>既限制信号提取时需使用的碎片离子范围</p>
+<p>为评分系统提供相对强度参考</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Precise RT values</p>
+<p>restrict signal extraction within the library-defined RT ranges</p>
+<p>RT calibration can also be achieved on high-scoring peptides from a preliminary search</p>
+<p>IM exhibits a much higher stability in a given mobility analyzer such as TIMS</p>
+</div>
+<h2 id="dia-benchmark-datasets">DIA BENCHMARK DATASETS</h2>
+<p>Different combinations of instrument platforms, data acquisition methods and analysis tools have largely increased the versatility of DIA analysis workflows, which in some cases yield inconsistent results of proteome identification and quantification.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": [], "search": "../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
